@@ -5,4 +5,7 @@ body {
   margin: 30px;
   border: 2px ridge #1d3557;
 }
-  
+head {
+  color: #64b5f6;
+  border: 4px ridge black;
+}
