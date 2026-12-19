@@ -1,8 +1,8 @@
-#baslik {
+body {
   color: #d6e6ff;
   background-color: #8ba8d0;
-  padding: 25 px;
-  margin: 30 px;
-  border: 2 px #1d3557;
+  padding: 25px;
+  margin: 30px;
+  border: 2px ridge #1d3557;
 }
   
