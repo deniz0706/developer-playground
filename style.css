@@ -1,5 +1,9 @@
-nav a{
+nav a {
   text-decoration: none;
-  background-color: red;
-  color: navy;
+  color: white;
+  background-color: navy;
+  padding: 10px 15px;
+  display: inline-block;
+  border-radius: 3px;
+  margin-right: 8px;
 }
