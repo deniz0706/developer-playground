@@ -1,79 +1,69 @@
 :root {
-  --bg: #0f172a;
-  --card-bg: #1e293b;
-  --accent: #6366f1;
-  --text: #f8fafc;
+  --bg: #09090b;
+  --card-bg: #18181b;
+  --border: #27272a;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
 }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, sans-serif;
-  background-color: var(--bg);
-  color: var(--text);
+  font-family: system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% -20%, #312e81 0%, transparent 55%),
+    var(--bg);
+  color: var(--text-main);
 }
 
-/* 🌫️ Buzlu Cam Efektli Header */
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 5%;
-  background: rgba(30, 41, 59, 0.7);
-  backdrop-filter: blur(10px);
+  padding: 16px 5%;
+  background: rgba(9, 9, 11, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
-}
-
-.logo {
-  font-weight: bold;
-  font-size: 1.2rem;
+  z-index: 10;
 }
 
 nav a {
-  color: #94a3b8;
+  color: var(--text-muted);
   text-decoration: none;
-  margin-left: 15px;
-  transition: 0.3s;
+  margin-left: 20px;
+  font-size: 0.9rem;
 }
 
 nav a:hover {
-  color: var(--text);
+  color: var(--text-main);
 }
 
-/* 🌈 Gradyan Başlık ve Hero Alanı */
-.hero {
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.hero h1 {
-  font-size: 2.2rem;
-  background: linear-gradient(to right, #818cf8, #c084fc);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* 📦 Esnek Kart Düzeni */
-.cards {
-  display: flex;
-  gap: 15px;
-  padding: 20px 5%;
-  flex-wrap: wrap;
-}
-
+/* 📦 İnce Çizgili Modern Kartlar */
 .card {
-  background: var(--card-bg);
-  padding: 20px;
-  border-radius: 12px;
-  flex: 1;
-  min-width: 220px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
 }
 
+.card h3 {
+  margin-top: 0;
+  color: var(--text-main);
+}
+
+.card p {
+  color: var(--text-muted);
+}
+
+/* 🔳 Vercel Tarzı Beyaz Buton */
 .btn {
-  background: var(--accent);
-  color: white;
+  background-color: #ffffff;
+  color: #000000;
   border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
 }
