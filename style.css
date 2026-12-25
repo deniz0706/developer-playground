@@ -1,12 +1,5 @@
-
-body {
-  color: #fffff;
-  background-color: #56d57;
-  padding: 25px;
-  margin: 30px;
-  border: 2px ridge #357;
-}
-head {
-  color: #64b5f6;
-  border: 4px ridge black;
+nav a{
+  text-decoration: none;
+  background-color: red;
+  color: navy;
 }
